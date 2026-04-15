@@ -1,0 +1,76 @@
+/* All Common CSS Strat */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a,
+a:hover {
+    text-decoration: none;
+    display: inline-block;
+}
+
+ul,
+ol {
+    list-style-type: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+
+.container {
+    width: 1320px;
+    margin: 0 auto;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+}
+
+/* All Common CSS End */
+
+
+#topHeader{
+    background: red;
+    padding: 16px 0;
+}
+.leftContent{
+    display: flex;
+    gap: 70px;
+}
+.leftContent p{
+    font-weight: 500px;
+    font-size: 16px;
+    line-height: 27px;
+    color: white;
+}
+.rightContent{
+    display: flex;
+    gap: 10px;
+}
+.commonsocial{
+width: 30px;
+height: 30px;
+border-radius: 50%;
+background: white;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.commonsocial i{
+    color: red;
+}
+
+
+
